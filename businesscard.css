@@ -1,0 +1,31 @@
+body{
+    margin-top:50px;
+    margin-left:180px;
+}
+.imgg{
+    width:300px;
+    height:300px;
+    align-items: center;
+}
+.flexxx{
+    display:flex;
+    border: 2px dotted blue;
+    padding:100px;
+    background-color:#e6e6fa;
+    width:650px;
+    height:250px;
+    justify-content:space-around ;
+    }
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+
+}
+     
+.cent{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.flexx{
+    padding-top: 50px;
+}
